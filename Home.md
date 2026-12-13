@@ -12,6 +12,8 @@ Part of Brian Ward's open learning lab at **[sumoward.github.io](https://sumowar
 - **[Architecture](Architecture)** — QML UI (`BarWidget.qml`, `Panel.qml`, `CountdownRing.qml`), Rust JSON-lines daemon (`rust/src/`), and Mermaid diagram
 - **[Usage and FAQ](Usage-and-FAQ)** — Multi-child profiles, scheduled reminders, Argon2id parent PIN rules, and atomic state storage
 
+- **[AI & Agent Lessons Learned](AI-Lessons-Learned)** — Bridging Rust + QML over JSON-lines, security-first Argon2id PIN flows, and testing desktop widgets headlessly
+
 ## What Was Explored Here
 
 - Bridging a lightweight Quickshell/Qt 6 `bar-widget` with a compiled Rust backend over **stdin/stdout JSON-lines** (`daemon`, `oneshot`, `bar-summary`)
